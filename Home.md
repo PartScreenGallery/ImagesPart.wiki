@@ -6,7 +6,7 @@ Welcome to the ImagesPart wiki!
 
 Here you can talk about future event for the **PartScreen** just do a comment.
 ----
-[[https://github.com/PartScreenGallery/ImagesPart/wiki/Eventos-em-breve|eventos]]
+[eventos](https://github.com/PartScreenGallery/ImagesPart/wiki/Eventos-em-breve)
 
 ----
 {{{Agora poden dar ideias}}}
